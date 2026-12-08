@@ -1,7 +1,11 @@
 .env
 data/
-outputs/
 .cache/
 __pycache__/
 *.pyc
 .venv/
+
+# Include outputs for demonstration
+!outputs/support_inbox_output.csv
+!outputs/support_inbox_output.xlsx
+!outputs/run_report.json
