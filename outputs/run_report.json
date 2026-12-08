@@ -1,0 +1,20 @@
+{
+  "total_messages": 200,
+  "classified": 200,
+  "replies_generated": 10,
+  "classification_errors": {},
+  "reply_errors": {},
+  "usage": {
+    "api_calls": 7,
+    "cache_hits": 13,
+    "failed_attempts": 1,
+    "input_tokens": 15510,
+    "output_tokens": 6419
+  },
+  "cost_per_1000_messages_usd": 0.01544475,
+  "cost_note": "Computed from measured token usage scaled to 1,000 messages, using the configured prices.",
+  "outputs": {
+    "csv": "outputs\\support_inbox_output.csv",
+    "xlsx": "outputs\\support_inbox_output.xlsx"
+  }
+}
