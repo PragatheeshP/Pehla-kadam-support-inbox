@@ -223,25 +223,6 @@ Both use template variables (`<<POLICY>>`, `<<MESSAGE>>`, etc.) replaced at runt
 
 ---
 
-## 📝 Task Context
-
-**Company:** Pehla Kadam (fictional online learning platform)  
-**Role:** Gen AI Tools & Automation  
-**Location:** Baner, Pune (in-person)  
-**Submission Deadline:** December 10, 2026, 11:59 PM IST  
-
-**Task Brief:** Automate support inbox classification and replies for 200 WhatsApp messages (Hinglish + English).
-
----
-
-## 👤 Author
-
-**Submission for:** Pehla Kadam Hiring Task  
-**Track:** Gen AI Tools & Automation  
-**Date:** December 2026  
-
----
-
 ## 📄 License
 
 MIT License - See LICENSE file
