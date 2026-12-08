@@ -1,7 +1,5 @@
 # Pehla Kadam Support Inbox Automation
 
-**Hiring Task Submission** | Gen AI Tools & Automation Role | December 2026
-
 Automated classification and reply generation for 200 customer support messages (Hinglish + English) using Gemini API.
 
 ---
